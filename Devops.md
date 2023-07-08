@@ -44,4 +44,4 @@ DevOps streamlines management and production costs by consolidating maintenance 
 
 **CTO / CIO:** Individual improvement and cross-skilling, greater flexibility and adaptability, freedom for brainstorming and experimentation, increased team engagement, cooperative and happier teams, appreciation from senior management, better process management, reliable and faster fixes, enhanced operational support.
 
-**CEO: **Decreased production costs, increased revenue, improved product quality, satisfied customers, reliable and stable IT infrastructure, lower downtime, improved organizational productivity.
+**CEO: ** Decreased production costs, increased revenue, improved product quality, satisfied customers, reliable and stable IT infrastructure, lower downtime, improved organizational productivity.
